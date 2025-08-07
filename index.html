@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-box login">
+            <form action="" id="loginForm">
+                <h1>Login</h1>
+                <div class="input-box">
+                    <input type="text" id="loginUsername" placeholder="Username" required>
+                </div>
+                <div class="input-box">
+                    <input type="password" id="loginPassword" placeholder="password" required>
+                    <div class="forgot-link">
+                        <a href="#">Forget Password</a>
+                    </div>
+                    <button type="submit" class="btn">Login</button>
+
+                </div>
+            </form>
+        </div>
+
+        <div class="form-box Register">
+            <form action="" id="registerForm">
+                <h1>Registration</h1>
+                <div class="input-box">
+                    <input type="text" placeholder="Username" required>
+                </div>
+                <div class="input-box">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="input-box">
+                    <input type="password" placeholder="password" required>
+                </div>
+                <div class="input-box">
+                    <input type="text" id="adminCode" placeholder="Admin Code (optional)">
+                </div>
+                <button type="submit" class="btn">Register</button>
+            </form>
+        </div>
+        <div class="toggle-box">
+
+
+            <div class="toggle-pannel toggle-left">
+                <h1>Hellow, Welcome!</h1>
+                <p>Don't have an account?</p>
+                <button class="btn register-btn">Register</button>
+            </div>
+            <div class="toggle-pannel toggle-right">
+                <h1> Welcome Back!</h1>
+                <p>Already have an account?</p>
+                <button class="btn login-btn">Login</button>
+            </div>
+        </div>
+        <div id="welcomeMessage" style="display:none; margin-top: 20px;">
+            <h2 id="greeting"></h2>
+            <button id="logoutBtn" class="btn">Logout</button>
+        </div>
+    </div>
+
+
+    <script src="js/java.js"></script>
+</body>
+
+
+
+</html>

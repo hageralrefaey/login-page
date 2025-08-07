@@ -1,0 +1,169 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(90deg,#e2e2e2, #c9d6ff);
+  padding: 40px;
+}
+
+.dashboard-container {
+  background: #fff;
+  max-width: 600px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  margin: 15px 0;
+}
+
+.input-box input, select {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: none;
+  background: #eee;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #7494ec;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.product-item img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(90deg,#e2e2e2, #c9d6ff);
+  padding: 40px;
+}
+
+.dashboard-container {
+  background: #fff;
+  max-width: 600px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  margin: 15px 0;
+}
+
+.input-box input, select {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: none;
+  background: #eee;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #7494ec;
+  color: white;
+  font-weight: 600;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-item {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.product-item img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+@media (max-width: 768px) {
+  .dashboard-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .product-form {
+    width: 100%;
+  }
+
+  .product-form input,
+  .product-form select,
+  .product-form button {
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .product-list {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .add-product-btn {
+    padding: 12px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-container {
+    padding: 10px;
+  }
+
+  .product-form input,
+  .product-form select,
+  .product-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .product-form {
+    padding: 10px;
+  }
+
+  .product-list {
+    padding: 10px;
+  }
+}
